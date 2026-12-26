@@ -27,3 +27,7 @@ typing-extensions>=4.12.0
 # Optional but useful
 ipython
 rich
+
+#tools
+beautifulsoup4
+tavily-python
