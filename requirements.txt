@@ -5,7 +5,9 @@ langchain-core>=0.3.0
 
 # Model Providers
 langchain_nvidia_ai_endpoints
-langchain-mistralai>=0.2.0
+langchain-groq
+langchain-cohere
+langchain-google-genai
 
 # UI
 streamlit>=1.35.0
