@@ -4,7 +4,7 @@ import os
 import requests
 import streamlit as st
 
-BACKEND_URL = https://debate-langgraph-project.onrender.com
+BACKEND_URL = 'https://debate-langgraph-project.onrender.com'
 
 st.set_page_config(page_title="AI Debate Arena", layout="wide")
 
